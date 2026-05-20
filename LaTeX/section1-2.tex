@@ -1,0 +1,57 @@
+\subsection{محاسبه پارامترهای مدل تاخیر خطی برای مسیر}
+علاوه بر پارامتر‌هایی که در بخش قبل محاسبه شدند و مربوط به خود گیت بودند پارامتر‌های دیگری هم وجود دارند که بر اساس قرارگیری در مدار محاسبه می‌شوند و وابسته به دیگر گیت‌های درون مدار نیز هست.
+(به اصطلاح \lr{path Parameters}).
+برای محاسبه پارامتر‌های مسیر تنها به گیت‌های داخل مسیر توجه می‌کنیم.
+\lr{{\large
+            \boldmath
+            $$
+              F = B G H  
+            $$
+            $$
+                \hat{f} = g_i h_i = \sqrt[n]{F} = F^{1/n}
+            $$
+            $$
+                \begin{aligned}
+                    D(delay)        &= n\hat{f} + P\\[7pt]
+                    P(Parasitic)        & = \sum_{i = 1}^{n}p_i \\[7pt]
+                    G(Logical)        & = \prod_{i = 1}^{n}g_i   \\[7pt]
+                    H(Electrical)        & = \frac{C_{out_{path}}}{C_{in_{path}}}\\[7pt]
+                    b(pathBranching) & = \frac{C_{onpath} + C_{offpath}}{C_{offpath}}\\[7pt]
+                    B                  & = \prod_{i = 1}^{n}b_i
+                \end{aligned}
+            $$
+}
+}
+و درنهایت برای محاسبه‌ی سایز هر گیت در حالتی که کمترین تاخیر را بدست آوریم ابتدا $\hat{f}$ را باید محاسبه کرد و از آن به صورت زیر $C_{in}$ یا همان سایز گیت را محاسبه می‌کنیم.
+\vspace*{-0.5cm}
+\lr{
+    {\large
+            \boldmath
+            $$\hat{f} = g_i h_i \rightarrow C_{in_i} = \frac{C_{out_i} g_i}{\hat{f}}$$
+}
+}
+در این گزارش  برای انتخاب سایز هر گیت مقدار محاسبه شده را به
+نزدیک ترین عدد صحیح گرد می‌کنیم. اعداد روی هر گیت نشان از مقدار خازن ورودی آن است نه سایز آن برای همین درنهایت برای بدست آوردن سایز گیت‌ها باید مقادیر بدست آمده برای $x$ و $y$ را بر $C_{in}$همان نوع گیت پایه تقسیم کنیم.
+\newimage[0.7\textwidth]{./images/circuit1.png}{مدار تحت آزمایش بعد از محاسبه پاراتر ها }{fig:circuit1}
+
+\newpage
+
+\lr{
+$$
+F = BGH = (3 \times 3 \times 1) \times \left(\frac{5}{3} \times \frac{7}{3} \times \frac{4}{3}\right) \times \frac{78}{40}
+$$
+$$
+F = 7 \times 13 = 91 \rightarrow \hat{f} = \sqrt[3]{F} = \sqrt[3]{91} \simeq \boxed{4.5 = \hat{f}}
+$$
+$$
+\Longrightarrow \begin{cases}
+     \hat{f} = g_1 h_1 \to 5/3 \times 3x/40 = 9/2 &\rightarrow \boxed{x=36} \\
+      \hat{f} = g_3 h_3 \to  4/3 \times 78/y = 9/2 \rightarrow y=208/9 &\rightarrow \boxed{y\simeq23}\\ 
+    \end{cases}
+$$
+$$
+D = n\hat{f} + P = 3 \times(9/2) + (2 + 3 + 2) = \boxed{21.5 = D}
+$$
+}
+
+یا توجه به مقادیر بدست آمده برای $x$ و $y$ ابعاد گیت‌های طبقه دوم و سوم را می‌توان برابر با \lr{$36/7 \simeq 5$} و \lr{$23/4\simeq6$} در نظر گرفت تا به تاخیر بهینه برسیم.

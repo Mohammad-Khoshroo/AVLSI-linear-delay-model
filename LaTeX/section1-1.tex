@@ -1,5 +1,5 @@
 
-\section{محاسبه پارامتر‌های مدل تاخیر خطی برای گیت‌های پایه}
+\subsection{محاسبه پارامتر‌های مدل تاخیر خطی برای گیت‌های پایه}
 
 \hspace*{2cm}
 \newimage[0.35\textwidth]{./images/LDM.png}{شماتیک عمومی مدارات در سطح ترانزیستور برای مدل تاخیر خطی}{fig:ldm}
@@ -18,9 +18,9 @@
                 \begin{aligned}
                     p(Parasitic)        & = \frac{C_{par}}{C_{inv}} \quad \text{(const)} \\[10pt]
                     g(Logical)        & = \frac{C_{in}}{C_{inv}} \quad \text{(const)}  \\[10pt]
-                    h(Electrical)        & = \frac{C_{out}}{C_{in}}\\[10pt]
-                    f(StageEffort)        & = g h\\[10pt]
-                    b(pathBranching) & = \frac{C_{onpath} + C_{offpath}}{C_{offpath}}
+                    h(Electrical)        & = \frac{C_{out_{onpath}}}{C_{in}}\\[10pt]
+                    f(StageEffort)        & = g h
+                    % b(pathBranching) & = \frac{C_{onpath} + C_{offpath}}{C_{offpath}}
                 \end{aligned}
             $$
         }
