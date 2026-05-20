@@ -1,9 +1,12 @@
 \documentclass[10pt,a4paper, twoside]{article}
+\setlength{\headheight}{13pt}
+\addtolength{\topmargin}{-1pt}
 
 \usepackage{setspace}
 \onehalfspacing
 
 \input{IEEE-Temp.tex}
+\includeonly{section02}
 
 \begin{document}
 
@@ -32,6 +35,9 @@
 \setprojectabstract{
 
     در این پروژه به بررسی، طراحی و تحلیل تاخیر یک مدار ترکیبی به روش \textbf{مدل تاخیر خطی} بر اساس \href{run:/utils/crn90g_2d5_lk_v1d2p1.l}{تکنولوژی \lr{nm}32}با استفاده از نرم‌افزار HSPICE  خواهیم پرداخت. در بخش نخست، به محاسبات پارامتر‌های لازم برای مدل تاخیر خطی پرداخته و مقادیر بهینه‌ی ابعاد گیت‌ها برای کمینه‌سازی تأخیر در مسیر بحرانی تعیین گردید. در بخش دوم به شبیه‌سازی مدار و بررسی طراحی‌های \lr{\textbf{Low Power}} و \lr{\textbf{High Performance}} می‌پردازیم. و در نهایت، با تحلیل نتایج حاصل از تغییر ابعاد ترانزیستورها، تأثیر این تغییرات بر تأخیر انتشار و توان مصرفی مدار مورد ارزیابی قرار گرفت و با استفاده از نتایج تاخیر کلی مدار کمینه می‌شود.
+    در این گزارش فرض شده که ما نسبت طراحی را برابر با نسبت تحرک‌پذیری الکترون‌ها به حفره‌ها و برابر با 2 در نظر گرفته‌ایم.
+
+    \newimage[\textwidth]{./images/circuit.png}{مدار تحت آزمایش}{fig:circuit}
 
 }
 
@@ -40,5 +46,10 @@
 \tableofcontents
 \newpage
 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\include{section01}
+\include{section02}
 
 \end{document}

@@ -1,0 +1,44 @@
+
+\section{محاسبه پارامتر‌های مدل تاخیر خطی برای گیت‌های پایه}
+
+\hspace*{2cm}
+\newimage[0.35\textwidth]{./images/LDM.png}{شماتیک عمومی مدارات در سطح ترانزیستور برای مدل تاخیر خطی}{fig:ldm}
+
+برای تحلیل زمانی مدار با استفاده از مدل تاخیر خطی ابتدا باید پارامترهای آن را برای هر طبقه از مسیر فعال ما محاسبه کرد. پیش از آن برای گیت‌های پایه این پارامتر‌ها را محاسبه می‌کنیم. برای محاسبه‌ی پارامتر \lr{h(Electrical Effort/Fanout)} می‌بایست در مدار بر اساس باری که روی گیت قرار می‌گیرد محاسبات را انجام داد.
+
+\lr{{\Large
+            \boldmath
+            $$
+                \tau = \tau_{inv} = 3RC = RC_{inv}
+            $$
+            $$
+                d_{gate} = \frac{\tau_{gate}}{\tau} = f + p =  g h + p
+            $$
+            $$
+                \begin{aligned}
+                    p(Parasitic)        & = \frac{C_{par}}{C_{inv}} \quad \text{(const)} \\[10pt]
+                    g(Logical)        & = \frac{C_{in}}{C_{inv}} \quad \text{(const)}  \\[10pt]
+                    h(Electrical)        & = \frac{C_{out}}{C_{in}}\\[10pt]
+                    f(StageEffort)        & = g h\\[10pt]
+                    b(pathBranching) & = \frac{C_{onpath} + C_{offpath}}{C_{offpath}}
+                \end{aligned}
+            $$
+        }
+}
+
+\newpage
+\begin{multicols}{2}
+    \newimage[0.35\textwidth]{./images/NAND2.png}{شماتیک گیت \lr{NAND2}\lr{\boldmath$$ p = 2 \quad,\quad g = {4}/{3}$$}}{fig:NAND2}
+    \newimage[0.35\textwidth]{./images/NOR2.png}{شماتیک گیت \lr{NOR2}\lr{\boldmath$$ p = 2 \quad,\quad g = {5}/{3}$$}}{fig:NOR2}
+\end{multicols}
+
+\begin{multicols}{2}
+    \newimage[0.47\textwidth]{./images/NAND3.png}{شماتیک گیت \lr{NAND3}\lr{\boldmath$$ p = 3 \quad,\quad g = {5}/{3}$$}}{fig:NAND3}
+    \newimage[0.35\textwidth]{./images/NOR3.png}{شماتیک گیت \lr{NOR3}\lr{\boldmath$$ p = 3 \quad,\quad g = {7}/{3}$$}}{fig:NOR3}
+\end{multicols}
+
+\vspace*{0.5cm}
+\newimage[0.7\textwidth]{./images/p.png}{جدول پارامتر تاخیر پارازیتی(\textbf{$p$}) برای گیت‌های پایه}{fig:p}
+
+\vspace*{0.5cm}
+\newimage[0.7\textwidth]{./images/g.png}{جدول پارامتر \lr{Logical-Effort}(\textbf{$g$}) برای گیت‌های پایه}{fig:g}
