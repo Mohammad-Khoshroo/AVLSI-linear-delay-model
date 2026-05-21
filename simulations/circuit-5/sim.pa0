@@ -1,0 +1,11 @@
+       1 x_circuit.
+       2 x_circuit.x_nor2.
+       3 x_circuit.x_nor3_1.
+       4 x_circuit.x_nor3_2.
+       5 x_circuit.x_nor3_3.
+       6 x_circuit.x_nand2_1.
+       7 x_circuit.x_nand2_2.
+       8 x_circuit.x_nand2_3.
+       9 x_circuit.x_inv_4.
+      10 x_circuit.x_inv_5.
+      11 x_circuit.x_inv.

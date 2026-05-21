@@ -1,0 +1,30 @@
+\subsection{مدار پنج سطحی}
+\newimage[\textwidth]{./images/circuit3.png}{مدار پنج سطحی تحت آزمایش بعد از محاسبه پاراتر ها }{fig:circuit3}
+\vspace*{-0.45cm}
+\lr{
+$$
+F = 91 \rightarrow \hat{f} = \sqrt[5]{F} = \sqrt[5]{91} \simeq \boxed{2.46 = \hat{f}}
+$$
+$$
+\Longrightarrow \begin{cases}
+    \hat{f} = g_1 h_1 \to 5/3 \times 3x/40 = 2.46 &\rightarrow \boxed{x=19.68} \\
+    \hat{f} = g_5 h_5 \to 1 \times 78/t = 2.46 &\rightarrow \boxed{t\simeq 31.7} \\
+    \hat{f} = g_4 h_4 \to  1 \times t/z = 2.46 &\rightarrow \boxed{z\simeq12.9}\\ 
+    \hat{f} = g_4 h_4 \to  4/3 \times z/y = 2.46 &\rightarrow \boxed{y\simeq7}\\     
+    \end{cases}
+$$
+$$
+D = n\hat{f} + P = 5 \times(2.46) + (2 + 3 + 2 + 1 + 1) = \boxed{21.3 = D}
+$$
+}
+
+یا توجه به مقادیر بدست آمده برای $x$ و $y$ و $z$ و $t$ ابعاد گیت‌های طبقه دوم و سوم و چهارم و پنجم را می‌توان برابر با \lr{$19.68/7 = 2.8 \simeq 3$} و \lr{$31.7/4=7.925\simeq8$} و \lr{$12.9/3=4.3 \simeq 4$} و \lr{$7/3=2.3 \simeq 2$} در نظر گرفت تا به تاخیر بهینه برسیم.
+
+\newcode[0.9]{SPICE}{codes/circuit-5.sp}{مدل‌سازی SPICE مدار پنج سطحی}{code:circuit-5}
+\newimage[0.9\textwidth]{./images/func-5-sim.png}{شکل‌موج شبیه‌سازی مدار برای درستی‌سنجی عملکرد مدار پنج سطحی}{fig:func-5-sim}
+\newcode[0.9]{SPICE}{codes/delay-5.sp}{نتیجه شبیه‌سازی مدار و اندازه‌گیری تاخیر‌های گره \lr{$\overline{out}$}}{code:delay-5}
+
+در آخر می‌توان تاخیر‌ها را در نمودار زیر با هم مقایسه کرد:
+
+\newimage[\textwidth]{./images/compare.png}{مقایسه انواع تاخیر اندازه‌گیری شده در شبیه‌سازی مدار برحسب تعداد سطح مدار}{fig:زcompare}
+می‌توان دریافت که برای حفظ منطق خروجی بهتر است که همان مدار سه سطحی را انتخاب کنیم چرا که تاخیر در مدار پنج سطحی خیلی بیشتر از سه سطحی است.

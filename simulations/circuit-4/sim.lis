@@ -1,0 +1,123 @@
+ ****** HSPICE -- P-2019.06-SP1-1 win64 (Sep 27 2019) ******                    
+  Copyright (c) 1986 - 2026 by Synopsys, Inc. All Rights Reserved.              
+  This software and the associated documentation are proprietary
+  to Synopsys, Inc. This software may only be used in accordance
+  with the terms and conditions of a written license agreement with
+  Synopsys, Inc. All other use, reproduction, or distribution of
+  this software is strictly prohibited.
+  Input File: sim.sp                                                            
+  Command line options: C:\synopsys\Hspice_P-2019.06-SP1-1\WIN64\hspice.com -i sim.sp -o D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\circuit-4\sim.lis
+  Start time: Thu May 21 20:47:12 2026
+  lic:  
+  lic: FLEXlm: SDK_12.3 
+  lic: USER:   Mohammad-Khohsroo    HOSTNAME: DESKTOP-GMQQFUO 
+  lic: HOSTID: "088fc3e7a24d"       PID:      2308 
+  lic: Using FLEXlm license file: 
+  lic: 27000@DESKTOP-GMQQFUO 
+  lic: Checkout 1 hspice 
+  lic: License/Maintenance for hspice will expire on 30-dec-2030/2020.12 
+  lic: 1(in_use)/99(total) FLOATING license(s) on SERVER 27000@DESKTOP-GMQQFUO 
+  lic:   
+1****** HSPICE -- P-2019.06-SP1-1 win64 (Sep 27 2019) ******                    
+ ******  
+ ******************** title ********************
+
+ ****** circuit name directory
+ circuit number to circuit name directory
+   number circuitname                     definition         multiplier
+        0 main circuit
+        1 x_circuit.                      cfunc4             1.00 
+        2 x_circuit.x_nor2.               nor2               1.00 
+        3 x_circuit.x_nor3_1.             nor3               1.00 
+        4 x_circuit.x_nor3_2.             nor3               1.00 
+        5 x_circuit.x_nor3_3.             nor3               1.00 
+        6 x_circuit.x_nand2_1.            nand2              1.00 
+        7 x_circuit.x_nand2_2.            nand2              1.00 
+        8 x_circuit.x_nand2_3.            nand2              1.00 
+        9 x_circuit.x_inv_1.              inv                1.00 
+       10 x_circuit.x_inv.                inv                1.00 
+  **info** (sim.sp:37) DC voltage reset to initial transient source value in source 0:va. new dc=0.0000D+00
+  **warning** (nmos:mn_r (..\..\include\custom_gates.inc:58)) Warning:  Acde = 0.263957 may be too small in BSIM4 model with w=2.56e-07 l=3.2e-08.
+  
+      
+ **info** set option symb=1 internally to help for convergence.
+ *****************************************************************
+ ******  option summary
+ ******
+ runlvl  = 6         bypass  = 2.0000    
+  Opening plot unit= 79
+ file=D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\circuit-4\sim.pa0
+
+ **info** dc convergence successful at Newton-Raphson method 
+ ******  
+ ******************** title ********************
+
+ ****** operating point information tnom=  25.000 temp=  25.000 ******
+ ****** operating point status is voltage   simulation time is     0.     
+     node    =voltage       node    =voltage       node    =voltage
+
+ + 0:a       =   0.       0:i       =   3.4241m  0:j       =   3.4241m
+ + 0:k       =   1.7987   0:l       =   1.7987   0:out_bar =  44.3423m
+ + 0:out_fano=   1.7843   0:vdd     =   1.8000   0:vss     =   0.     
+ + 1:a_bar   =   1.7849   1:nor_out =   3.4619m  1:out     =   1.7981 
+ + 2:x       =   1.7924   3:x       = 562.7251m  3:y       = 463.1523m
+ + 4:x       = 562.7267m  4:y       = 463.1598m  5:x       = 562.7251m
+ + 5:y       = 463.1523m  6:x       =   1.3496   7:x       =   1.3495 
+ + 8:x       =   1.3496 
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  18.8286p  targ=  53.9624p   trig=  35.1337p
+ t_fall=  20.5565p  targ= 272.1932p   trig= 251.6367p
+ tphl=  37.8951p  targ= 262.8951p   trig= 225.0000p
+ tplh=  29.3384p  targ= 444.3384p   trig= 415.0000p
+ tp=  33.6168p
+
+          ***** job concluded
+ ******  
+ ******************** title ********************
+
+ ****** job statistics summary tnom=  25.000 temp=  25.000 ******
+
+  ******  HSPICE Threads Information  ******
+
+  Command Line Threads Count :     1
+  Available CPU Count        :    16
+  Actual Threads Count       :     1
+
+
+  ******  Circuit Statistics  ******
+  # nodes       =     175 # elements   =      41
+  # resistors   =       0 # capacitors =       0 # inductors   =       0
+  # mutual_inds =       0 # vccs       =       0 # vcvs        =       0
+  # cccs        =       0 # ccvs       =       0 # volt_srcs   =       3
+  # curr_srcs   =       0 # diodes     =       0 # bjts        =       0
+  # jfets       =       0 # mosfets    =      38 # U elements  =       0
+  # T elements  =       0 # W elements =       0 # B elements  =       0
+  # S elements  =       0 # P elements =       0 # va device   =       0
+  # vector_srcs =       0 # N elements =       0
+
+
+  ******  Runtime Statistics (seconds)  ******
+
+  analysis           time    # points   tot. iter  conv.iter
+  op point           0.00           1          11
+  transient          0.07      120001        1988         517 rev=        47
+  readin             0.01
+  errchk             0.00
+  setup              0.00
+  output             0.00
+
+
+           peak memory used         63.99 megabytes
+           total cpu time            0.09 seconds
+           total elapsed time        0.14 seconds
+           job started at     20:47:12 05/21/2026
+           job ended   at     20:47:12 05/21/2026
+           job total runtime         0.14 seconds
+
+
+  lic: Release hspice token(s) 
+ lic: total license checkout elapse time:        0.03(s)
