@@ -1,0 +1,34 @@
+* "simulator" "HSPICE" 
+* "version" "P-2019.06-SP1-1 win64"
+* "format" "HSP"
+* "rundate" "00:33:29 05/21/2026 "
+* "netlist" "sim.sp "
+* "runtitle" "******************** title ********************"
+* time =    0.            
+* temperature =   25.0000        
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc=   1.0000p       
+.nodeset
++ a =   0.            
++ i =   3.4271m       
++ j =   3.4271m       
++ k =   1.7987        
++ l =   1.7987        
++ out =   1.7977        
++ out_bar =  44.6903m       
++ vdd =   1.8000        
++ vss =   0.            
++ x_circuit.a_bar =   1.7848        
++ x_circuit.nor_out =   3.4889m       
++ x_circuit.x_nor2.x =   1.7924        
++ x_circuit.x_nor3_1.x = 562.7786m       
++ x_circuit.x_nor3_1.y = 463.1953m       
++ x_circuit.x_nor3_2.x = 562.7811m       
++ x_circuit.x_nor3_2.y = 463.2076m       
++ x_circuit.x_nor3_3.x = 562.7786m       
++ x_circuit.x_nor3_3.y = 463.1953m       
++ x_circuit.x_nand2_1.x =   1.3496        
++ x_circuit.x_nand2_2.x =   1.3494        
++ x_circuit.x_nand2_3.x =   1.3496        
+***   END: Saved Operating Point ***                     

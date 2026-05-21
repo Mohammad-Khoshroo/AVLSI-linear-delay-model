@@ -72,7 +72,7 @@ Mn_3    out    in3  Vss   Vss  nmos     L= 'L'    W= 'Wn_min * scale'
 * Pull-Up Structure
 Mp_1    X      in1  Vdd   Vdd  pmos     L= 'L'    W= '3 * Wp_min * scale'
 Mp_2    Y      in2  X     Vdd  pmos     L= 'L'    W= '3 * Wp_min * scale'
-Mp_2    out    in3  Y     Vdd  pmos     L= 'L'    W= '3 * Wp_min * scale'
+Mp_3    out    in3  Y     Vdd  pmos     L= 'L'    W= '3 * Wp_min * scale'
 
 .ENDS NOR3
 
