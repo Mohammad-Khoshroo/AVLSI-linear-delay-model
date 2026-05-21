@@ -1,0 +1,381 @@
+****** HSPICE -- P-2019.06-SP1-1 win64 (Sep 27 2019) ******
+Input File: sim.sp
+lic:
+lic: FLEXlm: SDK_12.3
+lic: USER:   Mohammad-Khohsroo    HOSTNAME: DESKTOP-GMQQFUO
+lic: HOSTID: "088fc3e7a24d"       PID:      16312
+lic: Using FLEXlm license file:
+lic: 27000@DESKTOP-GMQQFUO
+lic: Checkout 1 hspice
+lic: License/Maintenance for hspice will expire on 30-dec-2030/2020.12
+lic: 1(in_use)/99(total) FLOATING license(s) on SERVER 27000@DESKTOP-GMQQFUO
+lic:
+
+ init: begin read circuit files, cpu clock= 1.04E-01
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/behave/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/AD/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/XILINX/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/TLINE/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/TI/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/SIGNET/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/PCI/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/LIN_TEC
+                         H/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/PET/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/DI0/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/COMLINE
+                         /
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/BURR_BR
+                         M/
+       option search = C:/synopsys/Hspice_P-2019.06-SP1-1/parts/BJT/
+       option nomod
+       option post =     2.00
+       option probe
+       option runlvl =     6.00
+ init: end read circuit files, cpu clock= 1.06E-01 peak memory=      62 mb
+ init: begin check errors, cpu clock= 1.06E-01
+ init: end check errors, cpu clock= 1.37E-01 peak memory=      63 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 1.37E-01
+       establish matrix -- done, cpu clock= 1.39E-01 peak memory=      63 mb
+       re-order matrix -- done, cpu clock= 1.40E-01 peak memory=      63 mb
+ init: end setup matrix, cpu clock= 1.44E-01 peak memory=      63 mb
+ sweep: data            data1            begin, #sweeps =  21
+ data: data=size_x_sweep    scale           =    2.50E+00
+ dcop: begin dcop, cpu clock= 1.46E-01
+ dcop: end dcop, cpu clock= 1.51E-01 peak memory=      63 mb tot_iter=      10
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran1    begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 1.54E-01
+ tran: time= 1.2937E-10 tot_iter=     301 conv_iter=      77 cpu clock= 1.69E-01
+ tran: time= 2.4228E-10 tot_iter=     426 conv_iter=     112 cpu clock= 1.74E-01
+ tran: time= 3.7395E-10 tot_iter=     621 conv_iter=     161 cpu clock= 1.82E-01
+ tran: time= 4.8320E-10 tot_iter=     913 conv_iter=     232 cpu clock= 1.92E-01
+ tran: time= 6.2000E-10 tot_iter=     941 conv_iter=     242 cpu clock= 1.93E-01
+ tran: time= 7.2016E-10 tot_iter=    1229 conv_iter=     315 cpu clock= 2.03E-01
+ tran: time= 8.4007E-10 tot_iter=    1408 conv_iter=     358 cpu clock= 2.09E-01
+ tran: time= 9.6325E-10 tot_iter=    1561 conv_iter=     398 cpu clock= 2.15E-01
+ tran: time= 1.0804E-09 tot_iter=    1826 conv_iter=     465 cpu clock= 2.24E-01
+ tran: time= 1.2000E-09 tot_iter=    1874 conv_iter=     481 cpu clock= 2.26E-01
+ sweep: tran tran1    end, cpu clock= 2.26E-01 peak memory=      63 mb
+ data: data=size_x_sweep    scale           =    2.75E+00
+ dcop: begin dcop, cpu clock= 2.28E-01
+ dcop: end dcop, cpu clock= 2.29E-01 peak memory=      63 mb tot_iter=      20
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran2    begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 2.29E-01
+ tran: time= 1.2930E-10 tot_iter=     310 conv_iter=      79 cpu clock= 2.40E-01
+ tran: time= 2.4224E-10 tot_iter=     434 conv_iter=     114 cpu clock= 2.44E-01
+ tran: time= 3.7363E-10 tot_iter=     630 conv_iter=     163 cpu clock= 2.51E-01
+ tran: time= 4.8383E-10 tot_iter=     927 conv_iter=     234 cpu clock= 2.62E-01
+ tran: time= 6.0521E-10 tot_iter=     952 conv_iter=     243 cpu clock= 2.63E-01
+ tran: time= 7.2390E-10 tot_iter=    1251 conv_iter=     320 cpu clock= 2.74E-01
+ tran: time= 8.4031E-10 tot_iter=    1438 conv_iter=     365 cpu clock= 2.81E-01
+ tran: time= 9.6712E-10 tot_iter=    1580 conv_iter=     403 cpu clock= 2.87E-01
+ tran: time= 1.0820E-09 tot_iter=    1856 conv_iter=     472 cpu clock= 2.97E-01
+ tran: time= 1.2000E-09 tot_iter=    1901 conv_iter=     487 cpu clock= 2.99E-01
+ sweep: tran tran2    end, cpu clock= 2.99E-01 peak memory=      64 mb
+ data: data=size_x_sweep    scale           =    3.00E+00
+ dcop: begin dcop, cpu clock= 3.00E-01
+ dcop: end dcop, cpu clock= 3.00E-01 peak memory=      64 mb tot_iter=      30
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran3    begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 3.00E-01
+ tran: time= 1.3047E-10 tot_iter=     305 conv_iter=      79 cpu clock= 3.12E-01
+ tran: time= 2.4219E-10 tot_iter=     429 conv_iter=     114 cpu clock= 3.17E-01
+ tran: time= 3.7314E-10 tot_iter=     627 conv_iter=     163 cpu clock= 3.24E-01
+ tran: time= 4.8422E-10 tot_iter=     917 conv_iter=     234 cpu clock= 3.35E-01
+ tran: time= 6.0519E-10 tot_iter=     942 conv_iter=     243 cpu clock= 3.36E-01
+ tran: time= 7.2375E-10 tot_iter=    1255 conv_iter=     322 cpu clock= 3.47E-01
+ tran: time= 8.4081E-10 tot_iter=    1439 conv_iter=     367 cpu clock= 3.53E-01
+ tran: time= 9.7337E-10 tot_iter=    1580 conv_iter=     405 cpu clock= 3.58E-01
+ tran: time= 1.0820E-09 tot_iter=    1855 conv_iter=     474 cpu clock= 3.68E-01
+ tran: time= 1.2000E-09 tot_iter=    1900 conv_iter=     489 cpu clock= 3.70E-01
+ sweep: tran tran3    end, cpu clock= 3.70E-01 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    3.25E+00
+ dcop: begin dcop, cpu clock= 3.70E-01
+ dcop: end dcop, cpu clock= 3.71E-01 peak memory=      70 mb tot_iter=      41
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran4    begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 3.71E-01
+ tran: time= 1.3097E-10 tot_iter=     305 conv_iter=      79 cpu clock= 3.82E-01
+ tran: time= 2.4215E-10 tot_iter=     427 conv_iter=     114 cpu clock= 3.86E-01
+ tran: time= 3.7285E-10 tot_iter=     636 conv_iter=     165 cpu clock= 3.94E-01
+ tran: time= 4.8048E-10 tot_iter=     926 conv_iter=     235 cpu clock= 4.04E-01
+ tran: time= 6.1202E-10 tot_iter=     954 conv_iter=     245 cpu clock= 4.05E-01
+ tran: time= 7.2253E-10 tot_iter=    1270 conv_iter=     326 cpu clock= 4.16E-01
+ tran: time= 8.4020E-10 tot_iter=    1455 conv_iter=     371 cpu clock= 4.23E-01
+ tran: time= 9.6608E-10 tot_iter=    1607 conv_iter=     411 cpu clock= 4.28E-01
+ tran: time= 1.0817E-09 tot_iter=    1892 conv_iter=     482 cpu clock= 4.38E-01
+ tran: time= 1.2000E-09 tot_iter=    1937 conv_iter=     497 cpu clock= 4.40E-01
+ sweep: tran tran4    end, cpu clock= 4.40E-01 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    3.50E+00
+ dcop: begin dcop, cpu clock= 4.41E-01
+ dcop: end dcop, cpu clock= 4.41E-01 peak memory=      70 mb tot_iter=      52
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran5    begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 4.41E-01
+ tran: time= 1.2403E-10 tot_iter=     319 conv_iter=      79 cpu clock= 4.53E-01
+ tran: time= 2.4213E-10 tot_iter=     444 conv_iter=     114 cpu clock= 4.57E-01
+ tran: time= 3.7307E-10 tot_iter=     649 conv_iter=     165 cpu clock= 4.64E-01
+ tran: time= 4.8161E-10 tot_iter=     947 conv_iter=     236 cpu clock= 4.74E-01
+ tran: time= 6.2000E-10 tot_iter=     980 conv_iter=     246 cpu clock= 4.75E-01
+ tran: time= 7.2360E-10 tot_iter=    1290 conv_iter=     324 cpu clock= 4.86E-01
+ tran: time= 8.4073E-10 tot_iter=    1482 conv_iter=     370 cpu clock= 4.93E-01
+ tran: time= 9.8438E-10 tot_iter=    1631 conv_iter=     408 cpu clock= 4.98E-01
+ tran: time= 1.0818E-09 tot_iter=    1916 conv_iter=     478 cpu clock= 5.09E-01
+ tran: time= 1.2000E-09 tot_iter=    1961 conv_iter=     493 cpu clock= 5.10E-01
+ sweep: tran tran5    end, cpu clock= 5.11E-01 peak memory=      71 mb
+ data: data=size_x_sweep    scale           =    3.75E+00
+ dcop: begin dcop, cpu clock= 5.11E-01
+ dcop: end dcop, cpu clock= 5.12E-01 peak memory=      71 mb tot_iter=      63
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran6    begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 5.12E-01
+ tran: time= 1.2583E-10 tot_iter=     312 conv_iter=      78 cpu clock= 5.23E-01
+ tran: time= 2.4217E-10 tot_iter=     437 conv_iter=     114 cpu clock= 5.27E-01
+ tran: time= 3.7310E-10 tot_iter=     635 conv_iter=     163 cpu clock= 5.35E-01
+ tran: time= 4.8144E-10 tot_iter=     942 conv_iter=     235 cpu clock= 5.45E-01
+ tran: time= 6.2000E-10 tot_iter=     973 conv_iter=     245 cpu clock= 5.46E-01
+ tran: time= 7.2069E-10 tot_iter=    1258 conv_iter=     319 cpu clock= 5.58E-01
+ tran: time= 8.4080E-10 tot_iter=    1443 conv_iter=     363 cpu clock= 5.64E-01
+ tran: time= 9.6714E-10 tot_iter=    1561 conv_iter=     396 cpu clock= 5.69E-01
+ tran: time= 1.0817E-09 tot_iter=    1845 conv_iter=     467 cpu clock= 5.78E-01
+ tran: time= 1.2000E-09 tot_iter=    1890 conv_iter=     482 cpu clock= 5.81E-01
+ sweep: tran tran6    end, cpu clock= 5.81E-01 peak memory=      71 mb
+ data: data=size_x_sweep    scale           =    4.00E+00
+ dcop: begin dcop, cpu clock= 5.81E-01
+ dcop: end dcop, cpu clock= 5.82E-01 peak memory=      71 mb tot_iter=      74
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran7    begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 5.82E-01
+ tran: time= 1.2664E-10 tot_iter=     328 conv_iter=      80 cpu clock= 5.94E-01
+ tran: time= 2.4202E-10 tot_iter=     454 conv_iter=     116 cpu clock= 5.98E-01
+ tran: time= 3.6698E-10 tot_iter=     641 conv_iter=     163 cpu clock= 6.06E-01
+ tran: time= 4.8393E-10 tot_iter=     914 conv_iter=     228 cpu clock= 6.15E-01
+ tran: time= 6.0275E-10 tot_iter=     939 conv_iter=     237 cpu clock= 6.16E-01
+ tran: time= 7.2878E-10 tot_iter=    1242 conv_iter=     315 cpu clock= 6.27E-01
+ tran: time= 8.4076E-10 tot_iter=    1429 conv_iter=     358 cpu clock= 6.34E-01
+ tran: time= 9.6655E-10 tot_iter=    1548 conv_iter=     391 cpu clock= 6.38E-01
+ tran: time= 1.0807E-09 tot_iter=    1817 conv_iter=     458 cpu clock= 6.47E-01
+ tran: time= 1.2000E-09 tot_iter=    1862 conv_iter=     473 cpu clock= 6.49E-01
+ sweep: tran tran7    end, cpu clock= 6.49E-01 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    4.25E+00
+ dcop: begin dcop, cpu clock= 6.50E-01
+ dcop: end dcop, cpu clock= 6.51E-01 peak memory=      70 mb tot_iter=      85
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran8    begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 6.51E-01
+ tran: time= 1.2598E-10 tot_iter=     315 conv_iter=      78 cpu clock= 6.62E-01
+ tran: time= 2.4179E-10 tot_iter=     442 conv_iter=     114 cpu clock= 6.66E-01
+ tran: time= 3.6605E-10 tot_iter=     632 conv_iter=     161 cpu clock= 6.73E-01
+ tran: time= 4.8284E-10 tot_iter=     933 conv_iter=     232 cpu clock= 6.83E-01
+ tran: time= 6.2000E-10 tot_iter=     961 conv_iter=     242 cpu clock= 6.84E-01
+ tran: time= 7.2889E-10 tot_iter=    1265 conv_iter=     320 cpu clock= 6.95E-01
+ tran: time= 8.4074E-10 tot_iter=    1451 conv_iter=     363 cpu clock= 7.01E-01
+ tran: time= 9.6117E-10 tot_iter=    1598 conv_iter=     402 cpu clock= 7.07E-01
+ tran: time= 1.0807E-09 tot_iter=    1878 conv_iter=     472 cpu clock= 7.17E-01
+ tran: time= 1.2000E-09 tot_iter=    1923 conv_iter=     487 cpu clock= 7.19E-01
+ sweep: tran tran8    end, cpu clock= 7.19E-01 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    4.50E+00
+ dcop: begin dcop, cpu clock= 7.20E-01
+ dcop: end dcop, cpu clock= 7.20E-01 peak memory=      70 mb tot_iter=      96
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran9    begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 7.20E-01
+ tran: time= 1.2580E-10 tot_iter=     338 conv_iter=      84 cpu clock= 7.32E-01
+ tran: time= 2.4162E-10 tot_iter=     461 conv_iter=     120 cpu clock= 7.36E-01
+ tran: time= 3.6361E-10 tot_iter=     650 conv_iter=     167 cpu clock= 7.43E-01
+ tran: time= 4.8255E-10 tot_iter=     958 conv_iter=     242 cpu clock= 7.54E-01
+ tran: time= 6.2000E-10 tot_iter=     986 conv_iter=     252 cpu clock= 7.55E-01
+ tran: time= 7.2741E-10 tot_iter=    1280 conv_iter=     328 cpu clock= 7.66E-01
+ tran: time= 8.4072E-10 tot_iter=    1481 conv_iter=     377 cpu clock= 7.72E-01
+ tran: time= 9.9085E-10 tot_iter=    1623 conv_iter=     415 cpu clock= 7.78E-01
+ tran: time= 1.0804E-09 tot_iter=    1889 conv_iter=     482 cpu clock= 7.87E-01
+ tran: time= 1.2000E-09 tot_iter=    1936 conv_iter=     498 cpu clock= 7.89E-01
+ sweep: tran tran9    end, cpu clock= 7.89E-01 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    4.75E+00
+ dcop: begin dcop, cpu clock= 7.90E-01
+ dcop: end dcop, cpu clock= 7.91E-01 peak memory=      70 mb tot_iter=     106
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran10   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 7.91E-01
+ tran: time= 1.2165E-10 tot_iter=     327 conv_iter=      80 cpu clock= 8.02E-01
+ tran: time= 2.4138E-10 tot_iter=     457 conv_iter=     118 cpu clock= 8.06E-01
+ tran: time= 3.6192E-10 tot_iter=     651 conv_iter=     165 cpu clock= 8.13E-01
+ tran: time= 4.8103E-10 tot_iter=     948 conv_iter=     236 cpu clock= 8.23E-01
+ tran: time= 6.1285E-10 tot_iter=     974 conv_iter=     246 cpu clock= 8.24E-01
+ tran: time= 7.2625E-10 tot_iter=    1278 conv_iter=     324 cpu clock= 8.35E-01
+ tran: time= 8.4068E-10 tot_iter=    1466 conv_iter=     369 cpu clock= 8.41E-01
+ tran: time= 9.7746E-10 tot_iter=    1608 conv_iter=     407 cpu clock= 8.47E-01
+ tran: time= 1.0802E-09 tot_iter=    1884 conv_iter=     476 cpu clock= 8.56E-01
+ tran: time= 1.2000E-09 tot_iter=    1931 conv_iter=     492 cpu clock= 8.58E-01
+ sweep: tran tran10   end, cpu clock= 8.58E-01 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    5.00E+00
+ dcop: begin dcop, cpu clock= 8.59E-01
+ dcop: end dcop, cpu clock= 8.59E-01 peak memory=      70 mb tot_iter=     116
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran11   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 8.59E-01
+ tran: time= 1.2044E-10 tot_iter=     321 conv_iter=      80 cpu clock= 8.70E-01
+ tran: time= 2.4137E-10 tot_iter=     446 conv_iter=     116 cpu clock= 8.74E-01
+ tran: time= 3.6181E-10 tot_iter=     640 conv_iter=     163 cpu clock= 8.82E-01
+ tran: time= 4.8072E-10 tot_iter=     934 conv_iter=     234 cpu clock= 8.92E-01
+ tran: time= 6.0798E-10 tot_iter=     962 conv_iter=     244 cpu clock= 8.93E-01
+ tran: time= 7.2622E-10 tot_iter=    1258 conv_iter=     320 cpu clock= 9.03E-01
+ tran: time= 8.4067E-10 tot_iter=    1443 conv_iter=     365 cpu clock= 9.10E-01
+ tran: time= 9.7680E-10 tot_iter=    1584 conv_iter=     403 cpu clock= 9.16E-01
+ tran: time= 1.0801E-09 tot_iter=    1861 conv_iter=     472 cpu clock= 9.25E-01
+ tran: time= 1.2000E-09 tot_iter=    1908 conv_iter=     488 cpu clock= 9.28E-01
+ sweep: tran tran11   end, cpu clock= 9.28E-01 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    5.25E+00
+ dcop: begin dcop, cpu clock= 9.28E-01
+ dcop: end dcop, cpu clock= 9.29E-01 peak memory=      70 mb tot_iter=     127
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran12   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 9.29E-01
+ tran: time= 1.3032E-10 tot_iter=     319 conv_iter=      81 cpu clock= 9.40E-01
+ tran: time= 2.4067E-10 tot_iter=     445 conv_iter=     116 cpu clock= 9.45E-01
+ tran: time= 3.6913E-10 tot_iter=     632 conv_iter=     162 cpu clock= 9.52E-01
+ tran: time= 4.8424E-10 tot_iter=     943 conv_iter=     237 cpu clock= 9.62E-01
+ tran: time= 6.2000E-10 tot_iter=     970 conv_iter=     247 cpu clock= 9.63E-01
+ tran: time= 7.2125E-10 tot_iter=    1261 conv_iter=     320 cpu clock= 9.74E-01
+ tran: time= 8.4059E-10 tot_iter=    1466 conv_iter=     369 cpu clock= 9.80E-01
+ tran: time= 9.6820E-10 tot_iter=    1604 conv_iter=     407 cpu clock= 9.85E-01
+ tran: time= 1.0812E-09 tot_iter=    1871 conv_iter=     473 cpu clock= 9.95E-01
+ tran: time= 1.2000E-09 tot_iter=    1916 conv_iter=     488 cpu clock= 9.96E-01
+ sweep: tran tran12   end, cpu clock= 9.97E-01 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    5.50E+00
+ dcop: begin dcop, cpu clock= 9.97E-01
+ dcop: end dcop, cpu clock= 9.98E-01 peak memory=      70 mb tot_iter=     138
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran13   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 9.98E-01
+ tran: time= 1.3016E-10 tot_iter=     310 conv_iter=      79 cpu clock= 1.01E+00
+ tran: time= 2.4087E-10 tot_iter=     431 conv_iter=     114 cpu clock= 1.01E+00
+ tran: time= 3.7097E-10 tot_iter=     620 conv_iter=     160 cpu clock= 1.02E+00
+ tran: time= 4.8425E-10 tot_iter=     917 conv_iter=     233 cpu clock= 1.03E+00
+ tran: time= 6.0048E-10 tot_iter=     942 conv_iter=     242 cpu clock= 1.03E+00
+ tran: time= 7.2272E-10 tot_iter=    1234 conv_iter=     316 cpu clock= 1.04E+00
+ tran: time= 8.4047E-10 tot_iter=    1429 conv_iter=     363 cpu clock= 1.05E+00
+ tran: time= 9.6760E-10 tot_iter=    1568 conv_iter=     401 cpu clock= 1.05E+00
+ tran: time= 1.0812E-09 tot_iter=    1832 conv_iter=     467 cpu clock= 1.06E+00
+ tran: time= 1.2000E-09 tot_iter=    1877 conv_iter=     482 cpu clock= 1.06E+00
+ sweep: tran tran13   end, cpu clock= 1.06E+00 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    5.75E+00
+ dcop: begin dcop, cpu clock= 1.06E+00
+ dcop: end dcop, cpu clock= 1.07E+00 peak memory=      70 mb tot_iter=     150
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran14   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 1.07E+00
+ tran: time= 1.3139E-10 tot_iter=     319 conv_iter=      81 cpu clock= 1.08E+00
+ tran: time= 2.4081E-10 tot_iter=     441 conv_iter=     116 cpu clock= 1.08E+00
+ tran: time= 3.7069E-10 tot_iter=     630 conv_iter=     162 cpu clock= 1.09E+00
+ tran: time= 4.8133E-10 tot_iter=     928 conv_iter=     234 cpu clock= 1.10E+00
+ tran: time= 6.1216E-10 tot_iter=     958 conv_iter=     244 cpu clock= 1.10E+00
+ tran: time= 7.2239E-10 tot_iter=    1254 conv_iter=     320 cpu clock= 1.11E+00
+ tran: time= 8.4068E-10 tot_iter=    1482 conv_iter=     375 cpu clock= 1.12E+00
+ tran: time= 9.8282E-10 tot_iter=    1624 conv_iter=     413 cpu clock= 1.12E+00
+ tran: time= 1.0813E-09 tot_iter=    1886 conv_iter=     478 cpu clock= 1.13E+00
+ tran: time= 1.2000E-09 tot_iter=    1931 conv_iter=     493 cpu clock= 1.14E+00
+ sweep: tran tran14   end, cpu clock= 1.14E+00 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    6.00E+00
+ dcop: begin dcop, cpu clock= 1.14E+00
+ dcop: end dcop, cpu clock= 1.14E+00 peak memory=      70 mb tot_iter=     162
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran15   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 1.14E+00
+ tran: time= 1.2939E-10 tot_iter=     319 conv_iter=      81 cpu clock= 1.15E+00
+ tran: time= 2.4033E-10 tot_iter=     446 conv_iter=     116 cpu clock= 1.15E+00
+ tran: time= 3.7150E-10 tot_iter=     643 conv_iter=     164 cpu clock= 1.16E+00
+ tran: time= 4.8397E-10 tot_iter=     956 conv_iter=     239 cpu clock= 1.17E+00
+ tran: time= 6.2000E-10 tot_iter=     983 conv_iter=     249 cpu clock= 1.17E+00
+ tran: time= 7.2017E-10 tot_iter=    1275 conv_iter=     322 cpu clock= 1.18E+00
+ tran: time= 8.4066E-10 tot_iter=    1475 conv_iter=     370 cpu clock= 1.19E+00
+ tran: time= 9.7547E-10 tot_iter=    1616 conv_iter=     408 cpu clock= 1.20E+00
+ tran: time= 1.0813E-09 tot_iter=    1887 conv_iter=     476 cpu clock= 1.20E+00
+ tran: time= 1.2000E-09 tot_iter=    1932 conv_iter=     491 cpu clock= 1.21E+00
+ sweep: tran tran15   end, cpu clock= 1.21E+00 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    6.25E+00
+ dcop: begin dcop, cpu clock= 1.21E+00
+ dcop: end dcop, cpu clock= 1.21E+00 peak memory=      70 mb tot_iter=     174
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran16   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 1.21E+00
+ tran: time= 1.3008E-10 tot_iter=     292 conv_iter=      75 cpu clock= 1.22E+00
+ tran: time= 2.4026E-10 tot_iter=     422 conv_iter=     112 cpu clock= 1.22E+00
+ tran: time= 3.7070E-10 tot_iter=     619 conv_iter=     160 cpu clock= 1.23E+00
+ tran: time= 4.8397E-10 tot_iter=     930 conv_iter=     235 cpu clock= 1.24E+00
+ tran: time= 6.2000E-10 tot_iter=     957 conv_iter=     245 cpu clock= 1.24E+00
+ tran: time= 7.2169E-10 tot_iter=    1261 conv_iter=     322 cpu clock= 1.25E+00
+ tran: time= 8.4062E-10 tot_iter=    1443 conv_iter=     367 cpu clock= 1.26E+00
+ tran: time= 9.6883E-10 tot_iter=    1581 conv_iter=     405 cpu clock= 1.26E+00
+ tran: time= 1.0810E-09 tot_iter=    1848 conv_iter=     471 cpu clock= 1.27E+00
+ tran: time= 1.2000E-09 tot_iter=    1893 conv_iter=     486 cpu clock= 1.28E+00
+ sweep: tran tran16   end, cpu clock= 1.28E+00 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    6.50E+00
+ dcop: begin dcop, cpu clock= 1.28E+00
+ dcop: end dcop, cpu clock= 1.28E+00 peak memory=      70 mb tot_iter=     186
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran17   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 1.28E+00
+ tran: time= 1.2940E-10 tot_iter=     295 conv_iter=      75 cpu clock= 1.29E+00
+ tran: time= 2.4002E-10 tot_iter=     427 conv_iter=     112 cpu clock= 1.29E+00
+ tran: time= 3.6417E-10 tot_iter=     622 conv_iter=     158 cpu clock= 1.30E+00
+ tran: time= 4.8213E-10 tot_iter=     929 conv_iter=     232 cpu clock= 1.31E+00
+ tran: time= 6.2000E-10 tot_iter=     958 conv_iter=     242 cpu clock= 1.31E+00
+ tran: time= 7.2067E-10 tot_iter=    1245 conv_iter=     315 cpu clock= 1.32E+00
+ tran: time= 8.4071E-10 tot_iter=    1446 conv_iter=     363 cpu clock= 1.33E+00
+ tran: time= 9.6616E-10 tot_iter=    1561 conv_iter=     396 cpu clock= 1.33E+00
+ tran: time= 1.0805E-09 tot_iter=    1840 conv_iter=     464 cpu clock= 1.34E+00
+ tran: time= 1.2000E-09 tot_iter=    1885 conv_iter=     479 cpu clock= 1.34E+00
+ sweep: tran tran17   end, cpu clock= 1.34E+00 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    6.75E+00
+ dcop: begin dcop, cpu clock= 1.34E+00
+ dcop: end dcop, cpu clock= 1.35E+00 peak memory=      70 mb tot_iter=     198
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran18   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 1.35E+00
+ tran: time= 1.2990E-10 tot_iter=     310 conv_iter=      79 cpu clock= 1.36E+00
+ tran: time= 2.4247E-10 tot_iter=     448 conv_iter=     117 cpu clock= 1.36E+00
+ tran: time= 3.6375E-10 tot_iter=     632 conv_iter=     162 cpu clock= 1.37E+00
+ tran: time= 4.8012E-10 tot_iter=     928 conv_iter=     233 cpu clock= 1.38E+00
+ tran: time= 6.2000E-10 tot_iter=     958 conv_iter=     244 cpu clock= 1.38E+00
+ tran: time= 7.2802E-10 tot_iter=    1261 conv_iter=     320 cpu clock= 1.39E+00
+ tran: time= 8.4080E-10 tot_iter=    1457 conv_iter=     368 cpu clock= 1.40E+00
+ tran: time= 9.6760E-10 tot_iter=    1577 conv_iter=     401 cpu clock= 1.41E+00
+ tran: time= 1.0813E-09 tot_iter=    1856 conv_iter=     471 cpu clock= 1.41E+00
+ tran: time= 1.2000E-09 tot_iter=    1901 conv_iter=     486 cpu clock= 1.42E+00
+ sweep: tran tran18   end, cpu clock= 1.42E+00 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    7.00E+00
+ dcop: begin dcop, cpu clock= 1.42E+00
+ dcop: end dcop, cpu clock= 1.42E+00 peak memory=      70 mb tot_iter=     210
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran19   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 1.42E+00
+ tran: time= 1.2947E-10 tot_iter=     312 conv_iter=      79 cpu clock= 1.43E+00
+ tran: time= 2.4244E-10 tot_iter=     450 conv_iter=     117 cpu clock= 1.43E+00
+ tran: time= 3.6352E-10 tot_iter=     640 conv_iter=     162 cpu clock= 1.44E+00
+ tran: time= 4.8411E-10 tot_iter=     933 conv_iter=     234 cpu clock= 1.45E+00
+ tran: time= 6.2000E-10 tot_iter=     960 conv_iter=     244 cpu clock= 1.45E+00
+ tran: time= 7.2779E-10 tot_iter=    1261 conv_iter=     320 cpu clock= 1.46E+00
+ tran: time= 8.4078E-10 tot_iter=    1464 conv_iter=     368 cpu clock= 1.47E+00
+ tran: time= 9.6727E-10 tot_iter=    1583 conv_iter=     401 cpu clock= 1.47E+00
+ tran: time= 1.0805E-09 tot_iter=    1863 conv_iter=     469 cpu clock= 1.48E+00
+ tran: time= 1.2000E-09 tot_iter=    1908 conv_iter=     484 cpu clock= 1.49E+00
+ sweep: tran tran19   end, cpu clock= 1.49E+00 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    7.25E+00
+ dcop: begin dcop, cpu clock= 1.49E+00
+ dcop: end dcop, cpu clock= 1.49E+00 peak memory=      70 mb tot_iter=     221
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran20   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 1.49E+00
+ tran: time= 1.2983E-10 tot_iter=     318 conv_iter=      81 cpu clock= 1.50E+00
+ tran: time= 2.4248E-10 tot_iter=     453 conv_iter=     119 cpu clock= 1.50E+00
+ tran: time= 3.6394E-10 tot_iter=     636 conv_iter=     164 cpu clock= 1.51E+00
+ tran: time= 4.8410E-10 tot_iter=     921 conv_iter=     234 cpu clock= 1.52E+00
+ tran: time= 6.0019E-10 tot_iter=     946 conv_iter=     243 cpu clock= 1.52E+00
+ tran: time= 7.2778E-10 tot_iter=    1250 conv_iter=     320 cpu clock= 1.53E+00
+ tran: time= 8.4078E-10 tot_iter=    1451 conv_iter=     368 cpu clock= 1.54E+00
+ tran: time= 9.6735E-10 tot_iter=    1570 conv_iter=     401 cpu clock= 1.54E+00
+ tran: time= 1.0804E-09 tot_iter=    1849 conv_iter=     469 cpu clock= 1.55E+00
+ tran: time= 1.2000E-09 tot_iter=    1894 conv_iter=     484 cpu clock= 1.55E+00
+ sweep: tran tran20   end, cpu clock= 1.55E+00 peak memory=      70 mb
+ data: data=size_x_sweep    scale           =    7.50E+00
+ dcop: begin dcop, cpu clock= 1.55E+00
+ dcop: end dcop, cpu clock= 1.56E+00 peak memory=      70 mb tot_iter=     231
+ output: D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performanc
+ sweep: tran tran21   begin, stop_t=  1.20E-09 #sweeps=**** cpu clock= 1.56E+00
+ tran: time= 1.2732E-10 tot_iter=     322 conv_iter=      81 cpu clock= 1.57E+00
+ tran: time= 2.4230E-10 tot_iter=     461 conv_iter=     119 cpu clock= 1.57E+00
+ tran: time= 3.6565E-10 tot_iter=     654 conv_iter=     166 cpu clock= 1.58E+00
+ tran: time= 4.8393E-10 tot_iter=     973 conv_iter=     242 cpu clock= 1.59E+00
+ tran: time= 6.2000E-10 tot_iter=    1000 conv_iter=     252 cpu clock= 1.59E+00
+ tran: time= 7.2381E-10 tot_iter=    1303 conv_iter=     329 cpu clock= 1.60E+00
+ tran: time= 8.4005E-10 tot_iter=    1502 conv_iter=     378 cpu clock= 1.61E+00
+ tran: time= 9.6277E-10 tot_iter=    1645 conv_iter=     416 cpu clock= 1.61E+00
+ tran: time= 1.0806E-09 tot_iter=    1932 conv_iter=     486 cpu clock= 1.62E+00
+ tran: time= 1.2000E-09 tot_iter=    1977 conv_iter=     501 cpu clock= 1.63E+00
+ sweep: tran tran21   end, cpu clock= 1.63E+00 peak memory=      70 mb
+ sweep: data            data            1 end
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)

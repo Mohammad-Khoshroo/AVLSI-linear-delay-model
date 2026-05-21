@@ -1,0 +1,493 @@
+ ****** HSPICE -- P-2019.06-SP1-1 win64 (Sep 27 2019) ******                    
+  Copyright (c) 1986 - 2026 by Synopsys, Inc. All Rights Reserved.              
+  This software and the associated documentation are proprietary
+  to Synopsys, Inc. This software may only be used in accordance
+  with the terms and conditions of a written license agreement with
+  Synopsys, Inc. All other use, reproduction, or distribution of
+  this software is strictly prohibited.
+  Input File: sim.sp                                                            
+  Command line options: C:\synopsys\Hspice_P-2019.06-SP1-1\WIN64\hspice.com -i sim.sp -o D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performance\sim.lis
+  Start time: Thu May 21 13:10:33 2026
+  lic:  
+  lic: FLEXlm: SDK_12.3 
+  lic: USER:   Mohammad-Khohsroo    HOSTNAME: DESKTOP-GMQQFUO 
+  lic: HOSTID: "088fc3e7a24d"       PID:      16312 
+  lic: Using FLEXlm license file: 
+  lic: 27000@DESKTOP-GMQQFUO 
+  lic: Checkout 1 hspice 
+  lic: License/Maintenance for hspice will expire on 30-dec-2030/2020.12 
+  lic: 1(in_use)/99(total) FLOATING license(s) on SERVER 27000@DESKTOP-GMQQFUO 
+  lic:   
+1****** HSPICE -- P-2019.06-SP1-1 win64 (Sep 27 2019) ******                    
+ ******  
+ ******************** title ********************
+
+ ****** circuit name directory
+ circuit number to circuit name directory
+   number circuitname                     definition         multiplier
+        0 main circuit
+        1 x_circuit.                      cfunc              1.00 
+        2 x_circuit.x_nor2.               nor2               1.00 
+        3 x_circuit.x_nor3_1.             nor3               1.00 
+        4 x_circuit.x_nor3_2.             nor3               1.00 
+        5 x_circuit.x_nor3_3.             nor3               1.00 
+        6 x_circuit.x_nand2_1.            nand2              1.00 
+        7 x_circuit.x_nand2_2.            nand2              1.00 
+        8 x_circuit.x_nand2_3.            nand2              1.00 
+        9 x_circuit.x_inv.                inv                1.00 
+  **info** (sim.sp:37) DC voltage reset to initial transient source value in source 0:va. new dc=0.0000D+00
+  **warning** (nmos:mn_r (..\..\include\custom_gates.inc:58)) Warning:  Acde = 0.263957 may be too small in BSIM4 model with w=1.6e-07 l=3.2e-08.
+  
+      
+ **info** set option symb=1 internally to help for convergence.
+ *****************************************************************
+ ******  option summary
+ ******
+ runlvl  = 6         bypass  = 2.0000    
+  Opening plot unit= 79
+ file=D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performance\sim.pa0
+
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     1 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.2586p  targ= 271.1615p   trig= 239.9030p
+ t_fall=  18.6601p  targ=  54.4274p   trig=  35.7672p
+ tphl=  26.3448p  targ=  41.3448p   trig=  15.0000p
+ tplh=  38.3243p  targ= 263.3243p   trig= 225.0000p
+ tp=  32.3345p
+ p_avg= 318.6710u  from=   0.             to=   1.2000n
+ p_max=   1.3745m    at=   1.0441n
+             from=   0.            to=   1.2000n
+ pdp=  10.3041f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     2 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.2390p  targ= 271.0766p   trig= 239.8377p
+ t_fall=  18.7219p  targ=  54.4616p   trig=  35.7396p
+ tphl=  26.3240p  targ=  41.3240p   trig=  15.0000p
+ tplh=  38.2390p  targ= 263.2390p   trig= 225.0000p
+ tp=  32.2815p
+ p_avg= 351.9795u  from=   0.             to=   1.2000n
+ p_max=   1.5195m    at= 644.7235p
+             from=   0.            to=   1.2000n
+ pdp=  11.3624f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     3 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.2262p  targ= 271.0095p   trig= 239.7833p
+ t_fall=  18.7731p  targ=  54.5007p   trig=  35.7276p
+ tphl=  26.3077p  targ=  41.3077p   trig=  15.0000p
+ tplh=  38.1688p  targ= 263.1688p   trig= 225.0000p
+ tp=  32.2383p
+ p_avg= 385.3860u  from=   0.             to=   1.2000n
+ p_max=   1.6652m    at= 644.6753p
+             from=   0.            to=   1.2000n
+ pdp=  12.4242f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     4 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.2201p  targ= 270.9583p   trig= 239.7382p
+ t_fall=  18.8194p  targ=  54.5309p   trig=  35.7114p
+ tphl=  26.2946p  targ=  41.2946p   trig=  15.0000p
+ tplh=  38.1112p  targ= 263.1112p   trig= 225.0000p
+ tp=  32.2029p
+ p_avg= 418.7759u  from=   0.             to=   1.2000n
+ p_max=   1.8109m    at= 644.6206p
+             from=   0.            to=   1.2000n
+ pdp=  13.4858f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     5 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.2105p  targ= 270.9126p   trig= 239.7021p
+ t_fall=  18.8856p  targ=  54.5719p   trig=  35.6863p
+ tphl=  26.2828p  targ=  41.2828p   trig=  15.0000p
+ tplh=  38.0654p  targ= 263.0654p   trig= 225.0000p
+ tp=  32.1741p
+ p_avg= 452.4104u  from=   0.             to=   1.2000n
+ p_max=   1.9564m    at=   1.0446n
+             from=   0.            to=   1.2000n
+ pdp=  14.5559f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     6 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.2028p  targ= 270.8783p   trig= 239.6755p
+ t_fall=  18.9131p  targ=  54.5850p   trig=  35.6719p
+ tphl=  26.2723p  targ=  41.2723p   trig=  15.0000p
+ tplh=  38.0328p  targ= 263.0328p   trig= 225.0000p
+ tp=  32.1525p
+ p_avg= 485.7895u  from=   0.             to=   1.2000n
+ p_max=   2.1022m    at= 644.5236p
+             from=   0.            to=   1.2000n
+ pdp=  15.6194f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     7 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1964p  targ= 270.8499p   trig= 239.6534p
+ t_fall=  18.9380p  targ=  54.6008p   trig=  35.6629p
+ tphl=  26.2654p  targ=  41.2654p   trig=  15.0000p
+ tplh=  38.0015p  targ= 263.0015p   trig= 225.0000p
+ tp=  32.1335p
+ p_avg= 519.1710u  from=   0.             to=   1.2000n
+ p_max=   2.2484m    at=   1.0442n
+             from=   0.            to=   1.2000n
+ pdp=  16.6828f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     8 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1815p  targ= 270.8098p   trig= 239.6283p
+ t_fall=  18.9709p  targ=  54.6238p   trig=  35.6529p
+ tphl=  26.2589p  targ=  41.2589p   trig=  15.0000p
+ tplh=  37.9668p  targ= 262.9668p   trig= 225.0000p
+ tp=  32.1128p
+ p_avg= 552.6278u  from=   0.             to=   1.2000n
+ p_max=   2.3939m    at= 244.2916p
+             from=   0.            to=   1.2000n
+ pdp=  17.7464f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     9 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1873p  targ= 270.7952p   trig= 239.6079p
+ t_fall=  18.9957p  targ=  54.6412p   trig=  35.6455p
+ tphl=  26.2532p  targ=  41.2532p   trig=  15.0000p
+ tplh=  37.9403p  targ= 262.9403p   trig= 225.0000p
+ tp=  32.0968p
+ p_avg= 585.7220u  from=   0.             to=   1.2000n
+ p_max=   2.5397m    at=   1.0441n
+             from=   0.            to=   1.2000n
+ pdp=  18.7998f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    10 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1881p  targ= 270.7741p   trig= 239.5861p
+ t_fall=  19.0201p  targ=  54.6599p   trig=  35.6398p
+ tphl=  26.2516p  targ=  41.2516p   trig=  15.0000p
+ tplh=  37.9129p  targ= 262.9129p   trig= 225.0000p
+ tp=  32.0823p
+ p_avg= 619.4434u  from=   0.             to=   1.2000n
+ p_max=   2.6853m    at=   1.0439n
+             from=   0.            to=   1.2000n
+ pdp=  19.8731f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    11 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1863p  targ= 270.7616p   trig= 239.5753p
+ t_fall=  19.0311p  targ=  54.6664p   trig=  35.6353p
+ tphl=  26.2482p  targ=  41.2482p   trig=  15.0000p
+ tplh=  37.8992p  targ= 262.8992p   trig= 225.0000p
+ tp=  32.0737p
+ p_avg= 652.8821u  from=   0.             to=   1.2000n
+ p_max=   2.8309m    at= 643.9157p
+             from=   0.            to=   1.2000n
+ pdp=  20.9403f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    12 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1801p  targ= 270.7265p   trig= 239.5463p
+ t_fall=  19.0192p  targ=  54.6607p   trig=  35.6416p
+ tphl=  26.2465p  targ=  41.2465p   trig=  15.0000p
+ tplh=  37.8680p  targ= 262.8680p   trig= 225.0000p
+ tp=  32.0573p
+ p_avg= 686.1372u  from=   0.             to=   1.2000n
+ p_max=   2.9738m    at=   1.0433n
+             from=   0.            to=   1.2000n
+ pdp=  21.9957f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    13 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1765p  targ= 270.7110p   trig= 239.5346p
+ t_fall=  19.0356p  targ=  54.6694p   trig=  35.6338p
+ tphl=  26.2426p  targ=  41.2426p   trig=  15.0000p
+ tplh=  37.8533p  targ= 262.8533p   trig= 225.0000p
+ tp=  32.0479p
+ p_avg= 719.5428u  from=   0.             to=   1.2000n
+ p_max=   3.1208m    at= 643.5184p
+             from=   0.            to=   1.2000n
+ pdp=  23.0599f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    14 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1760p  targ= 270.6992p   trig= 239.5232p
+ t_fall=  19.0640p  targ=  54.6886p   trig=  35.6246p
+ tphl=  26.2384p  targ=  41.2384p   trig=  15.0000p
+ tplh=  37.8400p  targ= 262.8400p   trig= 225.0000p
+ tp=  32.0392p
+ p_avg= 752.8655u  from=   0.             to=   1.2000n
+ p_max=   3.2657m    at= 643.4227p
+             from=   0.            to=   1.2000n
+ pdp=  24.1212f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    15 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1747p  targ= 270.6811p   trig= 239.5063p
+ t_fall=  19.0664p  targ=  54.6834p   trig=  35.6170p
+ tphl=  26.2372p  targ=  41.2372p   trig=  15.0000p
+ tplh=  37.8224p  targ= 262.8224p   trig= 225.0000p
+ tp=  32.0298p
+ p_avg= 786.2529u  from=   0.             to=   1.2000n
+ p_max=   3.4103m    at=   1.0433n
+             from=   0.            to=   1.2000n
+ pdp=  25.1835f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    16 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1764p  targ= 270.6709p   trig= 239.4944p
+ t_fall=  19.0760p  targ=  54.6982p   trig=  35.6222p
+ tphl=  26.2428p  targ=  41.2428p   trig=  15.0000p
+ tplh=  37.8099p  targ= 262.8099p   trig= 225.0000p
+ tp=  32.0264p
+ p_avg= 819.6763u  from=   0.             to=   1.2000n
+ p_max=   3.5536m    at=   1.0431n
+             from=   0.            to=   1.2000n
+ pdp=  26.2513f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    17 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1749p  targ= 270.6581p   trig= 239.4832p
+ t_fall=  19.0928p  targ=  54.7037p   trig=  35.6110p
+ tphl=  26.2400p  targ=  41.2400p   trig=  15.0000p
+ tplh=  37.7990p  targ= 262.7990p   trig= 225.0000p
+ tp=  32.0195p
+ p_avg= 853.2570u  from=   0.             to=   1.2000n
+ p_max=   3.6972m    at= 245.0039p
+             from=   0.            to=   1.2000n
+ pdp=  27.3209f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    18 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1782p  targ= 270.6510p   trig= 239.4728p
+ t_fall=  19.0961p  targ=  54.7098p   trig=  35.6137p
+ tphl=  26.2318p  targ=  41.2318p   trig=  15.0000p
+ tplh=  37.7879p  targ= 262.7879p   trig= 225.0000p
+ tp=  32.0098p
+ p_avg= 886.5295u  from=   0.             to=   1.2000n
+ p_max=   3.8431m    at= 244.9480p
+             from=   0.            to=   1.2000n
+ pdp=  28.3777f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    19 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1797p  targ= 270.6435p   trig= 239.4639p
+ t_fall=  19.1138p  targ=  54.7195p   trig=  35.6057p
+ tphl=  26.2308p  targ=  41.2308p   trig=  15.0000p
+ tplh=  37.7783p  targ= 262.7783p   trig= 225.0000p
+ tp=  32.0045p
+ p_avg= 919.9543u  from=   0.             to=   1.2000n
+ p_max=   3.9887m    at= 244.9221p
+             from=   0.            to=   1.2000n
+ pdp=  29.4427f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    20 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1768p  targ= 270.6348p   trig= 239.4580p
+ t_fall=  19.1234p  targ=  54.7232p   trig=  35.5998p
+ tphl=  26.2286p  targ=  41.2286p   trig=  15.0000p
+ tplh=  37.7715p  targ= 262.7715p   trig= 225.0000p
+ tp=  32.0000p
+ p_avg= 953.4143u  from=   0.             to=   1.2000n
+ p_max=   4.1333m    at= 244.9656p
+             from=   0.            to=   1.2000n
+ pdp=  30.5093f
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    21 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ t_rise=  31.1686p  targ= 270.6158p   trig= 239.4472p
+ t_fall=  19.1579p  targ=  54.7575p   trig=  35.5996p
+ tphl=  26.2258p  targ=  41.2258p   trig=  15.0000p
+ tplh=  37.7618p  targ= 262.7618p   trig= 225.0000p
+ tp=  31.9938p
+ p_avg= 986.4253u  from=   0.             to=   1.2000n
+ p_max=   4.2814m    at= 644.7415p
+             from=   0.            to=   1.2000n
+ pdp=  31.5595f
+
+          ***** job concluded
+ ******  
+ ******************** title ********************
+
+ ****** job statistics summary tnom=  25.000 temp=  25.000 ******
+
+  ******  HSPICE Threads Information  ******
+
+  Command Line Threads Count :     1
+  Available CPU Count        :    16
+  Actual Threads Count       :     1
+
+
+  ******  Circuit Statistics  ******
+  # nodes       =     166 # elements   =      39
+  # resistors   =       0 # capacitors =       0 # inductors   =       0
+  # mutual_inds =       0 # vccs       =       0 # vcvs        =       0
+  # cccs        =       0 # ccvs       =       0 # volt_srcs   =       3
+  # curr_srcs   =       0 # diodes     =       0 # bjts        =       0
+  # jfets       =       0 # mosfets    =      36 # U elements  =       0
+  # T elements  =       0 # W elements =       0 # B elements  =       0
+  # S elements  =       0 # P elements =       0 # va device   =       0
+  # vector_srcs =       0 # N elements =       0
+
+
+  ******  Runtime Statistics (seconds)  ******
+
+  analysis           time    # points   tot. iter  conv.iter
+  op point           0.02           1         231
+  transient          1.45     2520021       40192       10262 rev=      1044
+  readin             0.03
+  errchk             0.03
+  setup              0.01
+  output             0.00
+
+
+           peak memory used         71.35 megabytes
+           total cpu time            1.55 seconds
+           total elapsed time        1.63 seconds
+           job started at     13:10:33 05/21/2026
+           job ended   at     13:10:34 05/21/2026
+           job total runtime         1.63 seconds
+
+
+  lic: Release hspice token(s) 
+ lic: total license checkout elapse time:        0.06(s)

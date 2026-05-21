@@ -1,0 +1,366 @@
+ ****** HSPICE -- P-2019.06-SP1-1 win64 (Sep 27 2019) ******                    
+  Copyright (c) 1986 - 2026 by Synopsys, Inc. All Rights Reserved.              
+  This software and the associated documentation are proprietary
+  to Synopsys, Inc. This software may only be used in accordance
+  with the terms and conditions of a written license agreement with
+  Synopsys, Inc. All other use, reproduction, or distribution of
+  this software is strictly prohibited.
+  Input File: sim.sp                                                            
+  Command line options: C:\synopsys\Hspice_P-2019.06-SP1-1\WIN64\hspice.com -i sim.sp -o D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performance\static\sim.lis
+  Start time: Thu May 21 16:49:52 2026
+  lic:  
+  lic: FLEXlm: SDK_12.3 
+  lic: USER:   Mohammad-Khohsroo    HOSTNAME: DESKTOP-GMQQFUO 
+  lic: HOSTID: "088fc3e7a24d"       PID:      23600 
+  lic: Using FLEXlm license file: 
+  lic: 27000@DESKTOP-GMQQFUO 
+  lic: Checkout 1 hspice 
+  lic: License/Maintenance for hspice will expire on 30-dec-2030/2020.12 
+  lic: 1(in_use)/99(total) FLOATING license(s) on SERVER 27000@DESKTOP-GMQQFUO 
+  lic:   
+1****** HSPICE -- P-2019.06-SP1-1 win64 (Sep 27 2019) ******                    
+ ******  
+ ******************** title ********************
+
+ ****** circuit name directory
+ circuit number to circuit name directory
+   number circuitname                     definition         multiplier
+        0 main circuit
+        1 x_circuit.                      cfunc              1.00 
+        2 x_circuit.x_nor2.               nor2               1.00 
+        3 x_circuit.x_nor3_1.             nor3               1.00 
+        4 x_circuit.x_nor3_2.             nor3               1.00 
+        5 x_circuit.x_nor3_3.             nor3               1.00 
+        6 x_circuit.x_nand2_1.            nand2              1.00 
+        7 x_circuit.x_nand2_2.            nand2              1.00 
+        8 x_circuit.x_nand2_3.            nand2              1.00 
+        9 x_circuit.x_inv.                inv                1.00 
+  **warning** (nmos:mn_r (..\..\..\include\custom_gates.inc:58)) Warning:  Acde = 0.263957 may be too small in BSIM4 model with w=1.6e-07 l=3.2e-08.
+  
+      
+ **info** set option symb=1 internally to help for convergence.
+ *****************************************************************
+ ******  option summary
+ ******
+ runlvl  = 6         bypass  = 2.0000    
+  Opening plot unit= 79
+ file=D:\UT.CE\Term-06\AVLSI\CA\CA02\simulations\low-power-vs-high-performance\static\sim.pa0
+
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     1 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 222.8772u  from=   0.             to=   1.2000n
+ p_max= 222.8772u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     2 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 246.7695u  from=   0.             to=   1.2000n
+ p_max= 246.7695u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     3 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 270.6595u  from=   0.             to=   1.2000n
+ p_max= 270.6595u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     4 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 294.5477u  from=   0.             to=   1.2000n
+ p_max= 294.5477u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     5 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 318.4345u  from=   0.             to=   1.2000n
+ p_max= 318.4345u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     6 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 342.3203u  from=   0.             to=   1.2000n
+ p_max= 342.3203u    at=   0.        
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     7 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 366.2052u  from=   0.             to=   1.2000n
+ p_max= 366.2052u    at=   0.        
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     8 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 390.0894u  from=   0.             to=   1.2000n
+ p_max= 390.0894u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =     9 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 413.9730u  from=   0.             to=   1.2000n
+ p_max= 413.9730u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    10 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 437.8561u  from=   0.             to=   1.2000n
+ p_max= 437.8561u    at=   0.        
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    11 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 461.7387u  from=   0.             to=   1.2000n
+ p_max= 461.7387u    at=   0.        
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    12 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 485.6210u  from=   0.             to=   1.2000n
+ p_max= 485.6210u    at=   0.        
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    13 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 509.5031u  from=   0.             to=   1.2000n
+ p_max= 509.5031u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    14 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 533.3848u  from=   0.             to=   1.2000n
+ p_max= 533.3848u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    15 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 557.2663u  from=   0.             to=   1.2000n
+ p_max= 557.2663u    at=   0.        
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    16 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 581.1477u  from=   0.             to=   1.2000n
+ p_max= 581.1477u    at=   0.        
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    17 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 605.0288u  from=   0.             to=   1.2000n
+ p_max= 605.0288u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    18 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 628.9098u  from=   0.             to=   1.2000n
+ p_max= 628.9098u    at= 168.2080p
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    19 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 652.7907u  from=   0.             to=   1.2000n
+ p_max= 652.7907u    at=   0.        
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    20 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 676.6715u  from=   0.             to=   1.2000n
+ p_max= 676.6715u    at=   0.        
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ **info** dc convergence successful at Newton-Raphson method 
+
+   *** data name = size_x_sweep , index =    21 ***
+
+ ******
+ ******************** title ********************
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ p_avg= 700.5522u  from=   0.             to=   1.2000n
+ p_max= 700.5522u    at=   0.        
+             from=   0.            to=   1.2000n
+
+          ***** job concluded
+ ******  
+ ******************** title ********************
+
+ ****** job statistics summary tnom=  25.000 temp=  25.000 ******
+
+  ******  HSPICE Threads Information  ******
+
+  Command Line Threads Count :     1
+  Available CPU Count        :    16
+  Actual Threads Count       :     1
+
+
+  ******  Circuit Statistics  ******
+  # nodes       =     166 # elements   =      39
+  # resistors   =       0 # capacitors =       0 # inductors   =       0
+  # mutual_inds =       0 # vccs       =       0 # vcvs        =       0
+  # cccs        =       0 # ccvs       =       0 # volt_srcs   =       3
+  # curr_srcs   =       0 # diodes     =       0 # bjts        =       0
+  # jfets       =       0 # mosfets    =      36 # U elements  =       0
+  # T elements  =       0 # W elements =       0 # B elements  =       0
+  # S elements  =       0 # P elements =       0 # va device   =       0
+  # vector_srcs =       0 # N elements =       0
+
+
+  ******  Runtime Statistics (seconds)  ******
+
+  analysis           time    # points   tot. iter  conv.iter
+  op point           0.02           1         210
+  transient          0.03     2520021        1050         525 rev=         0
+  readin             0.01
+  errchk             0.00
+  setup              0.00
+  output             0.00
+
+
+           peak memory used         63.91 megabytes
+           total cpu time            0.07 seconds
+           total elapsed time        0.10 seconds
+           job started at     16:49:52 05/21/2026
+           job ended   at     16:49:52 05/21/2026
+           job total runtime         0.10 seconds
+
+
+  lic: Release hspice token(s) 
+ lic: total license checkout elapse time:        0.03(s)
